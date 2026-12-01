@@ -16,7 +16,7 @@ Estudiante de Licenciatura en Sistemas en la **Universidad ORT Uruguay** y found
 
 Me apasiona construir productos reales: desde la arquitectura backend hasta la experiencia de usuario final.
 
-## 🚀 Proyecto destacado
+## 🚀 Proyectos destacados
 
 ### [Travel Plan — App de viajes grupales](https://apps.apple.com/app/id6764034623)
 
@@ -24,6 +24,13 @@ Me apasiona construir productos reales: desde la arquitectura backend hasta la e
 
 **Stack:** React · TypeScript · Capacitor · Supabase · Tailwind CSS · Vite  
 **Features:** Itinerarios · Gastos grupales · Votaciones · Tiempo real · Exportación PDF
+
+### [Tablero Finora — Kanban para equipos de proyecto](https://github.com/Finora-uy/Tablero-Kanban)
+
+> Tablero Kanban + Scrum del equipo de Finora, mi proyecto final en ORT. Incluye límites de WIP, roadmap, hitos, control de horas y disponibilidad, planning poker en vivo, Definition of Ready/Done y trazabilidad requisito → tarea → PR. Se integra con GitHub (ramas, PRs y estado del CI en cada tarea) y envía recordatorios por email.
+
+**Stack:** Preact · JavaScript · Supabase (Auth, Postgres, Realtime) · Vercel (funciones y cron) · Brevo  
+**Features:** Kanban · Roadmap · Planning poker · Webhook de GitHub · Excel de trazabilidad · Tiempo real
 
 ---
 
@@ -33,6 +40,7 @@ Me apasiona construir productos reales: desde la arquitectura backend hasta la e
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Preact](https://img.shields.io/badge/Preact-673AB8?style=for-the-badge&logo=preact&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
