@@ -18,7 +18,7 @@ Me apasiona construir productos reales: desde la arquitectura backend hasta la e
 
 ## 🚀 Proyecto destacado
 
-### [Travel Plan — App de viajes grupales](https://travel-wishlist.com)
+### [Travel Plan — App de viajes grupales](https://apps.apple.com/app/id6764034623)
 
 > App móvil fullstack para planificar viajes solos o en grupo, con itinerarios compartidos, gastos, checklists, votaciones y más. Publicada en el App Store.
 
